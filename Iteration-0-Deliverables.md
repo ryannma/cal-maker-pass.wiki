@@ -13,3 +13,7 @@ I am the Mechanical Engineering shop manager and I want to be able to track peop
 
 I am an Invention Lab shop manager, and I would like to know if the cost of a customer’s purchase is part of a financially sponsored class, so I can consolidate and bill the sponsor accordingly.
 
+![](https://cloud.githubusercontent.com/assets/3326994/6383650/ac6ae242-bd07-11e4-99ea-25808dfec5af.jpg)
+![](https://cloud.githubusercontent.com/assets/3326994/6383649/ac5a5652-bd07-11e4-9c12-0015267861ee.jpg)
+![](https://cloud.githubusercontent.com/assets/3326994/6383651/ac74ecf6-bd07-11e4-9c04-6868d5cbfd62.jpg)
+![](https://cloud.githubusercontent.com/assets/3326994/6383652/ac772bec-bd07-11e4-91da-62647338d8ff.jpg)
